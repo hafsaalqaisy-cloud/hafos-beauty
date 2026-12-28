@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Jost:wght@400;600&display=swap');
+$plum: #4a1634; $rose: #c2466b; $blush: #fbeef1;
+body { margin: 0; font-family: system-ui, sans-serif; background: $blush; color: $plum; }
+nav { display: flex; flex-wrap: wrap; gap: 1rem; padding: 1rem 5%; background: $plum;
+  a { color: white; text-decoration: none; } .logo { margin-inline-end: auto; font: 1.4rem Georgia, serif; } }
+main { max-width: 960px; margin: auto; padding: 1rem; }
+input, select, button { font: inherit; padding: .5rem .8rem; margin: .25rem; border: 1px solid $rose; border-radius: 6px; }
+button { background: $rose; color: white; cursor: pointer; &:disabled { opacity: .5; } }
+form { display: flex; flex-direction: column; max-width: 420px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 1rem; margin-top: 1rem; }
+.card { display: grid; gap: .5rem; padding: 1rem; background: white; color: inherit; text-decoration: none; }
+.swatch { display: inline-block; width: 40px; height: 40px; border-radius: 50%; &.big { width: 140px; height: 140px; } }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem; }
+.warn { color: #9a3b00; font-weight: 600; }
+
+.hero { background: linear-gradient(120deg, $plum, $rose); color: white; padding: 2.5rem; border-radius: 16px; margin-bottom: 1.5rem;
+  h1 { font: 2.4rem Georgia, serif; margin: 0; } a { color: white; font-weight: 600; } }
+.card { border-radius: 12px; &:hover, &:focus-visible { outline: 2px solid $rose; } }
+.photo { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 10px;
+  &.empty { display: grid; place-items: center; background: $blush; } }
+.dot { display: inline-block; width: 14px; height: 14px; border-radius: 50%; vertical-align: middle; }
+.product { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2rem; align-items: start; }
+
+body { font-family: Jost, system-ui, sans-serif; }
+h1, h2, .logo { font-family: 'Playfair Display', Georgia, serif !important; }
+main { max-width: 1100px; min-height: 70vh; }
+.hero { display: flex; flex-wrap: wrap; align-items: center; gap: 2rem; background: #ebd2d0; color: $plum;
+  div { flex: 1 1 260px; } img { flex: 1 1 260px; max-width: 420px; width: 100%; border-radius: 12px; }
+  h1 { font-size: 2.8rem; } a { display: inline-block; background: $plum; color: white; padding: .8rem 1.8rem; border-radius: 30px; text-decoration: none; } }
+.cats { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem;
+  button { display: grid; justify-items: center; gap: .4rem; background: none; color: $plum; border: 0; }
+  img { width: 90px; height: 90px; border-radius: 50%; object-fit: cover; }
+  [aria-pressed='true'] { font-weight: 600; text-decoration: underline; } }
+.card { overflow: hidden; align-content: start; box-shadow: 0 4px 16px rgba($plum, .08);
+  a { display: grid; gap: .3rem; color: inherit; text-decoration: none; }
+  .photo { transition: transform .3s; } &:hover .photo { transform: scale(1.04); }
+  meter { width: 100%; } input { max-width: 100%; box-sizing: border-box; } }
+button { border-radius: 30px; }
+form { background: white; padding: 1.2rem; border-radius: 12px; margin-top: 1.5rem; }
+footer { display: flex; flex-wrap: wrap; gap: 1.5rem; padding: 2rem 5%; margin-top: 3rem; background: $plum; color: white; a { color: white; } }
+.heart { justify-self: start; background: none; color: $rose; font-size: 1.3rem; padding: .2rem .7rem; }
+.related { grid-column: 1 / -1; }
+section.card { margin-bottom: 1rem; }
+
+body { background: radial-gradient(circle at 10% 15%, #f6d5d9 0, transparent 40%), radial-gradient(circle at 92% 45%, #f3e2cf 0, transparent 38%), radial-gradient(circle at 30% 95%, #ead3e2 0, transparent 42%), #fdf8f6; background-attachment: fixed; }
+nav { background: linear-gradient(100deg, #2e0c20, #52193a); border-bottom: 2px solid #d8b47a; align-items: center; padding-block: .8rem; }
+.brand { display: flex; align-items: center; gap: .7rem; line-height: 1;
+  b { display: block; font: 600 1.7rem 'Cormorant Garamond', Georgia, serif; letter-spacing: .24em; color: white; }
+  small { display: block; margin-top: .25rem; font-size: .66rem; letter-spacing: .62em; color: #f3ddb4; } }
+footer { background: #2e0c20; border-top: 2px solid #d8b47a; }
